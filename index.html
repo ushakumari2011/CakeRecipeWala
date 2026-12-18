@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>BakeSmart India - केक, ब्रेड, कुकीज़, ब्राउनी और चॉकलेट बेकिंग गाइड व टूल</title>
+  <meta name="description" content="घर पर केक, ब्रेड, बन, कुकीज़, ब्राउनी और चॉकलेट बनाने के 4 अलग-अलग स्मार्ट कैलकुलेटर, प्रीमिक्स गाइड, डेकोरेशन टिप्स और बेस्ट बेकिंग टूल्स की तुलना।" />
+  <meta name="keywords" content="cake calculator Hindi, bread bun recipe India, cookies brownie chocolate making, baking tools comparison, baking premix" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="BakeSmart India - केक, ब्रेड, कुकीज़ और चॉकलेट बेकिंग टूल" />
+  <meta property="og:description" content="1 मिनट में केक, ब्रेड, बन, कुकीज़, ब्राउनी और होममेड चॉकलेट का सटीक माप और बनाने की विधि जानें!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://YOUR_DOMAIN.com/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1200" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">🎂 BakeSmart India</a>
+      <div class="nav-links">
+        <a href="#tools">प्रोडक्ट्स</a>
+        <a href="#calculator">बेकिंग कैलकुलेटर</a>
+        <a href="#guide">बेकिंग गाइड</a>
+        <button class="share-site-btn" onclick="shareWebsite()">📲 शेयर करें</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>केक, ब्रेड, कुकीज़, ब्राउनी और चॉकलेट — सब कुछ एक ही जगह</h1>
+    <p>4 अलग-अलग स्मार्ट कैलकुलेटर, प्रीमिक्स व स्क्रैच विधि, डेकोरेशन गाइड, और सबसे किफायती बेकिंग टूल्स की तुलना करें।</p>
+    <div class="hero-btns">
+      <a href="#calculator" class="btn-primary">माप व विधि निकालें</a>
+      <a href="#tools" class="btn-secondary">टूल्स व सामग्री देखें</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div class="ad-slot">
+      <span>Advertisement Space (यहाँ आपका AdSense बैनर दिखेगा)</span>
+    </div>
+
+    <!-- 4 अलग-अलग स्मार्ट कैलकुलेटर (टैब्स के साथ) -->
+    <section id="calculator" class="calc-section">
+      <h2>🧮 स्मार्ट बेकिंग और चॉकलेट कैलकुलेटर</h2>
+      <p>आप क्या बनाना चाहते हैं? नीचे दिए गए टैब्स में से चुनें और तुरंत सटीक माप, तापमान और विधि जानें:</p>
+
+      <div class="calc-tabs">
+        <button class="tab-btn active" onclick="switchCalcTab('cake', this)">🍰 केक व ब्राउनी</button>
+        <button class="tab-btn" onclick="switchCalcTab('bread', this)">🍞 ब्रेड और बन</button>
+        <button class="tab-btn" onclick="switchCalcTab('cookie', this)">🍪 कुकीज़</button>
+        <button class="tab-btn" onclick="switchCalcTab('choco', this)">🍫 चॉकलेट</button>
+      </div>
+
+      <!-- 1. केक व ब्राउनी कैलकुलेटर -->
+      <div id="tab-cake" class="calc-panel active">
+        <div class="calc-controls">
+          <div class="input-group">
+            <label for="cakeWeight">केक का वज़न:</label>
+            <select id="cakeWeight">
+              <option value="0.5">0.5 Kg (आधा किलो)</option>
+              <option value="1" selected>1 Kg (एक किलो)</option>
+              <option value="1.5">1.5 Kg (डेढ़ किलो)</option>
+              <option value="2">2 Kg (दो किलो)</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="cakeMethod">बनाने का तरीका:</label>
+            <select id="cakeMethod">
+              <option value="scratch">स्क्रैच से (मैदा / आटा)</option>
+              <option value="premix">बेकरी प्रीमिक्स से (पानी + तेल)</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="cakeType">केक या ब्राउनी चुनें:</label>
+            <select id="cakeType">
+              <option value="chocolate">डार्क चॉकलेट / चोको लावा केक</option>
+              <option value="blackforest">ब्लैक फॉरेस्ट केक</option>
+              <option value="truffle">चॉकलेट ट्रफल केक (गनाश सहित)</option>
+              <option value="vanilla">क्लासिक वनीला स्पंज केक</option>
+              <option value="custard">वनीला कस्टर्ड केक (मिल्क पाउडर सहित)</option>
+              <option value="redvelvet">रेड वेलवेट केक</option>
+              <option value="butterscotch">बटरस्कॉच केक</option>
+              <option value="pineapple">पाइनएप्पल केक</option>
+              <option value="ragi">हेल्दी रागी चॉकलेट केक</option>
+              <option value="sooji">सूजी (रवा) केक</option>
+              <option value="fruitcake">ड्राई फ्रूट / टूटी-फ्रूटी केक</option>
+              <option value="fudgy_brownie">फ़जी डार्क चॉकलेट ब्राउनी</option>
+              <option value="walnut_brownie">वॉलनट (अखरोट) ब्राउनी</option>
+            </select>
+          </div>
+          <button class="calc-btn" onclick="runCalculator('cake')">माप व विधि देखें</button>
+        </div>
+      </div>
+
+      <!-- 2. ब्रेड और बन कैलकुलेटर -->
+      <div id="tab-bread" class="calc-panel">
+        <div class="calc-controls">
+          <div class="input-group">
+            <label for="breadWeight">आटे की मात्रा (बैच):</label>
+            <select id="breadWeight">
+              <option value="0.5" selected>1 लोफ / 6–8 बन (~250g आटा)</option>
+              <option value="1">2 लोफ / 12–16 बन (~500g आटा)</option>
+              <option value="2">बड़ा बैच (~1 Kg आटा)</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="breadType">ब्रेड या बन का प्रकार:</label>
+            <select id="breadType">
+              <option value="white_bread">क्लासिक सफ़ेद ब्रेड लोफ</option>
+              <option value="brown_bread">हेल्दी ब्राउन / गेहूँ ब्रेड</option>
+              <option value="garlic_bread">चीज़ी गार्लिक ब्रेड लोफ</option>
+              <option value="burger_bun">सॉफ्ट बर्गर बन</option>
+              <option value="ladi_pav">बेकरी लादी पाँव</option>
+            </select>
+          </div>
+          <button class="calc-btn" onclick="runCalculator('bread')">माप व विधि देखें</button>
+        </div>
+      </div>
+
+      <!-- 3. कुकीज़ कैलकुलेटर -->
+      <div id="tab-cookie" class="calc-panel">
+        <div class="calc-controls">
+          <div class="input-group">
+            <label for="cookieWeight">कुकीज़ की मात्रा (बैच):</label>
+            <select id="cookieWeight">
+              <option value="0.5" selected>लगभग 10–12 कुकीज़</option>
+              <option value="1">लगभग 20–24 कुकीज़</option>
+              <option value="2">लगभग 40–48 कुकीज़</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="cookieType">कुकीज़ का प्रकार:</label>
+            <select id="cookieType">
+              <option value="butter_cookies">बटर / चोको चिप कुकीज़</option>
+              <option value="nankhatai">देसी नानखटाई कुकीज़</option>
+            </select>
+          </div>
+          <button class="calc-btn" onclick="runCalculator('cookie')">माप व विधि देखें</button>
+        </div>
+      </div>
+
+      <!-- 4. होममेड चॉकलेट कैलकुलेटर -->
+      <div id="tab-choco" class="calc-panel">
+        <div class="calc-controls">
+          <div class="input-group">
+            <label for="chocoWeight">चॉकलेट की मात्रा:</label>
+            <select id="chocoWeight">
+              <option value="0.5" selected>~250g (छोटा बैच / 1–2 बार)</option>
+              <option value="1">~500g (मीडियम बैच)</option>
+              <option value="2">~1 Kg (गिफ्टिंग / बड़ा बैच)</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="chocoType">चॉकलेट का प्रकार:</label>
+            <select id="chocoType">
+              <option value="dark_choco">डार्क व ड्राई फ्रूट चॉकलेट बार</option>
+              <option value="milk_choco">मिल्क / नटी चॉकलेट बाइट्स</option>
+            </select>
+          </div>
+          <button class="calc-btn" onclick="runCalculator('choco')">माप व विधि देखें</button>
+        </div>
+      </div>
+
+      <div id="calcResult" class="calc-result"></div>
+    </section>
+
+    <!-- प्रोडक्ट कम्पैरिज़न सेक्शन -->
+    <section id="tools">
+      <h2 class="section-title">🛍️ बेस्ट बेकिंग टूल्स और सामग्री</h2>
+      <div class="filters">
+        <input type="text" id="searchInput" placeholder="खोजें (जैसे: OTG, यीस्ट, ब्रेड टिन, चॉको चिप्स, शुगर बॉल्स, मोल्ड)..." />
+        <select id="budgetFilter">
+          <option value="all">सभी बजट</option>
+          <option value="500">₹500 के अंदर</option>
+          <option value="1500">₹1,500 के अंदर</option>
+          <option value="5000">₹5,000 के अंदर</option>
+          <option value="10000">₹10,000 के अंदर</option>
+        </select>
+        <div class="category-btns">
+          <button class="cat-btn active" data-cat="all">सभी सामान</button>
+          <button class="cat-btn" data-cat="tech">टेक / इलेक्ट्रिक टूल्स</button>
+          <button class="cat-btn" data-cat="tools">मोल्ड्स व टूल्स</button>
+          <button class="cat-btn" data-cat="decor">डेकोरेशन व स्प्रिंकल्स</button>
+          <button class="cat-btn" data-cat="ingredients">इंग्रेडिएंट्स (यीस्ट/चॉकलेट/प्रीमिक्स)</button>
+          <button class="cat-btn" data-cat="storage">स्टोरेज व पैकेजिंग</button>
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <div id="compareSection">
+      <div class="compare-header">
+        <h2>प्रोडक्ट तुलना (Side-by-Side)</h2>
+        <button onclick="clearCompare()" class="clear-btn">साफ करें</button>
+      </div>
+      <div id="compareTableContainer"></div>
+    </div>
+
+    <div class="ad-slot">
+      <span>Advertisement Space (AdSense इन-आर्टिकल विज्ञापन)</span>
+    </div>
+
+    <section id="guide" class="guide-section">
+      <h2>📚 होम बेकरी और चॉकलेट मेकिंग टिप्स</h2>
+      <div class="guide-grid">
+        <div class="guide-card">
+          <h3>🍞 ब्रेड और बन के लिए गोल्डन रूल</h3>
+          <p>ब्रेड और पाँव सॉफ्ट बनाने के लिए गुनगुने पानी/दूध का उपयोग करें (ज्यादा गर्म नहीं), कम से कम 8–10 मिनट आटा गूँधें और पहली बार 1 घंटे व दूसरी बार 30 मिनट के लिए फूलने (proofing) दें।</p>
+        </div>
+        <div class="guide-card">
+          <h3>🍪 क्रंची कुकीज़ कैसे बनाएं?</h3>
+          <p>कुकीज़ का आटा बहुत ज़्यादा न गूँधें। बेक करने से पहले 15 मिनट फ्रिज में रखें ताकि बेक होते समय वे फैलें नहीं और किनारे क्रिस्पी बनें।</p>
+        </div>
+        <div class="guide-card">
+          <h3>🍫 चॉकलेट पिघलाने का सही तरीका</h3>
+          <p>डार्क या मिल्क कंपाउंड चॉकलेट को कभी सीधे आग पर न रखें। हमेशा <strong>डबल बॉयलर (उबलते पानी के ऊपर काँच के बाउल में)</strong> या माइक्रोवेव में 20-20 सेकंड रुककर पिघलाएं।</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="social-banner">
+    <h3>डेली बेकिंग डील्स और रेसिपी टिप्स के लिए हमसे जुड़ें!</h3>
+    <div class="social-links">
+      <a href="https://whatsapp.com/channel/YOUR_CHANNEL" target="_blank" class="soc-btn wa">WhatsApp चैनल</a>
+      <a href="https://instagram.com/YOUR_HANDLE" target="_blank" class="soc-btn ig">Instagram</a>
+      <a href="https://facebook.com/YOUR_PAGE" target="_blank" class="soc-btn fb">Facebook</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-links">
+      <button onclick="openInfoModal('about')">About Us</button>
+      <button onclick="openInfoModal('contact')">Contact Us</button>
+      <button onclick="openInfoModal('privacy')">Privacy Policy</button>
+      <button onclick="openInfoModal('disclaimer')">Affiliate Disclaimer</button>
+    </div>
+    <p class="disclaimer-text">
+      <strong>डिस्क्लेमर:</strong> As an Amazon Associate I earn from qualifying purchases. इस साइट पर दिए गए कुछ लिंक एफिलिएट लिंक हो सकते हैं। कीमतें समय-समय पर बदलती रहती हैं, कृपया ऑर्डर करने से पहले Amazon या Flipkart पर ताज़ा कीमत ज़रूर जांच लें।
+    </p>
+    <p class="copyright">© 2026 BakeSmart India. All rights reserved.</p>
+  </footer>
+
+  <div id="compareBar">
+    <span id="compareCount">0 प्रोडक्ट चुने गए हैं</span>
+    <button onclick="showCompareTable()">तुलना देखें (Compare Now)</button>
+  </div>
+
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" onclick="closeInfoModal()">&times;</span>
+      <h2 id="modalTitle">जानकारी</h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
