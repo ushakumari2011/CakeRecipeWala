@@ -26,7 +26,7 @@
         <a href="#tools">प्रोडक्ट्स</a>
         <a href="#calculator">बेकिंग कैलकुलेटर</a>
         <a href="#guide">बेकिंग गाइड</a>
-        <button class="share-site-btn" onclick="shareWebsite()">📲 शेयर करें</button>
+        <button class="share-site-btn" onclick="shareOnWhatsApp()">📲 शेयर करें</button>
       </div>
     </div>
   </nav>
@@ -265,5 +265,12 @@
 
   <script src="products.js"></script>
   <script src="script.js"></script>
+  <script>
+function shareOnWhatsApp() {
+  const pageUrl = encodeURIComponent(window.location.href);
+  const text = encodeURIComponent("केक बनाने की आसान रेसिपी, बेकिंग कैलकुलेटर और टिप्स देखें: ");
+  window.open(`https://wa.me/?text=${text}${pageUrl}`, '_blank');
+}
+</script>
 </body>
 </html>
